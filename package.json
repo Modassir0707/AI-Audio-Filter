@@ -1,0 +1,14 @@
+{
+  "name": "ai-audio-filter",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run client\" \"npm run server\"",
+    "client": "cd client && npm run dev",
+    "server": "cd server && npm run dev"
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "framer-motion": "^12.38.0",
+    "openai": "^6.34.0"
+  }
+}
